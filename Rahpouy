@@ -1,0 +1,445 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="وب‌سایت رسمی هیأت رهپویان ولایت بابل، فعالیت‌های فرهنگی، مذهبی و خیریه">
+<meta name="theme-color" content="#103c2b">
+<title>هیأت رهپویان ولایت بابل</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: #f7f5ef;
+  color: #252b25;
+  line-height: 2;
+}
+
+header {
+  background: linear-gradient(135deg,#174b35,#08271d);
+  color: white;
+  text-align: center;
+  padding: 45px 18px;
+  border-bottom: 5px solid #d2ae58;
+}
+
+.logo {
+  font-size: 43px;
+  color: #e8c66d;
+}
+
+header h1 {
+  font-size: 29px;
+  margin: 10px 0;
+}
+
+header h2 {
+  font-size: 18px;
+  color: #e8c66d;
+  font-weight: normal;
+}
+
+header p { margin-top: 10px; }
+
+nav {
+  background: #092c20;
+  text-align: center;
+  padding: 12px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+  font-size: 14px;
+}
+
+nav a:hover { color: #e8c66d; }
+
+.hero {
+  text-align: center;
+  padding: 65px 20px;
+  background: linear-gradient(135deg,#205c40,#103522);
+  color: white;
+}
+
+.hero h2 {
+  color: #f0d17b;
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 760px;
+  margin: auto;
+}
+
+.btn {
+  display: inline-block;
+  background: #d3b15f;
+  color: #15291d;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin: 12px 5px;
+  font-weight: bold;
+}
+
+.btn:hover { background: #edcf7d; }
+
+.section {
+  max-width: 1050px;
+  margin: auto;
+  padding: 45px 20px;
+}
+
+.section h2 {
+  color: #145136;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 13px;
+  border: 1px solid #e8dfc7;
+  box-shadow: 0 4px 12px #0000000c;
+}
+
+.card h3 {
+  color: #17543a;
+  margin: 8px 0;
+}
+
+.icon {
+  font-size: 32px;
+}
+
+.manager {
+  background: #eae5d5;
+  border-radius: 15px;
+  padding: 25px;
+  text-align: center;
+}
+
+.manager h3 {
+  color: #145136;
+  font-size: 23px;
+}
+
+.donation {
+  background: #103c2b;
+  color: white;
+  padding: 30px 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.donation h2 { color: #f0d17b; }
+
+.bank-info {
+  background: white;
+  color: #222;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+  overflow-wrap: anywhere;
+}
+
+.bank-info p { margin: 12px 0; }
+
+.bank-number {
+  direction: ltr;
+  display: inline-block;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.copy-btn {
+  background: #d3b15f;
+  border: none;
+  color: #17291d;
+  padding: 8px 15px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-family: inherit;
+  margin: 5px;
+}
+
+.contact {
+  background: #eae5d5;
+  padding: 28px 20px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.contact a {
+  color: #145136;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.eitaa {
+  background: #0876bb;
+  color: white;
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 9px;
+  text-decoration: none;
+  margin: 12px;
+  font-weight: bold;
+}
+
+footer {
+  background: #092c20;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  font-size: 14px;
+}
+
+@media(max-width:600px) {
+  header h1 { font-size: 23px; }
+  header h2 { font-size: 15px; }
+  .hero h2 { font-size: 22px; }
+  nav a { font-size: 12px; padding: 4px 6px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">✦ یا زینب کبری (س) ✦</div>
+  <h1>هیأت رهپویان ولایت بابل</h1>
+  <h2>کتائب ام‌المصائب حضرت زینب کبری سلام‌الله‌علیها</h2>
+  <p>فرهنگ، ایمان، همبستگی و خدمت به نیازمندان</p>
+  <p>بابل ـ استان مازندران</p>
+</header>
+
+<nav>
+  <a href="#about">درباره ما</a>
+  <a href="#activities">فعالیت‌ها</a>
+  <a href="#international">بین‌الملل</a>
+  <a href="#charity">خدمات خیریه</a>
+  <a href="#donation">کمک مردمی</a>
+  <a href="#contact">ارتباط با ما</a>
+</nav>
+
+<section class="hero">
+  <h2>در مسیر ولایت، فرهنگ و خدمت</h2>
+  <p>
+    هیأت رهپویان ولایت بابل با هدف ترویج معارف اهل‌بیت
+    علیهم‌السلام، برگزاری مراسم مذهبی، گسترش ارتباطات
+    فرهنگی و خدمت‌رسانی به خانواده‌های نیازمند فعالیت می‌کند.
+  </p>
+  <a class="btn" href="https://eitaa.com/rahpouy" target="_blank" rel="noopener">
+    ورود به کانال رسمی ایتا
+  </a>
+</section>
+
+<section class="section" id="about">
+  <h2>درباره هیأت</h2>
+  <div class="manager">
+    <h3>مدیریت هیأت: علی میکانیکی</h3>
+    <p>
+      هیأت رهپویان ولایت بابل مجموعه‌ای فرهنگی و مذهبی
+      است که در زمینه ترویج معارف اهل‌بیت (ع)، برگزاری
+      مراسم مذهبی، فعالیت‌های اجتماعی و کمک‌رسانی به
+      نیازمندان فعالیت می‌کند.
+    </p>
+  </div>
+</section>
+
+<section class="section" id="activities">
+  <h2>فعالیت‌های فرهنگی و مذهبی</h2>
+  <div class="cards">
+
+    <div class="card">
+      <div class="icon">🕌</div>
+      <h3>مراسم مذهبی</h3>
+      <p>برگزاری مراسم عزاداری، جشن‌های مذهبی، دعا و برنامه‌های مناسبتی.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📚</div>
+      <h3>فعالیت فرهنگی</h3>
+      <p>آموزش معارف اهل‌بیت (ع)، برنامه‌های فرهنگی و تولید محتوای اسلامی.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📢</div>
+      <h3>تبلیغ معارف تشیع</h3>
+      <p>معرفی فرهنگ شیعه، سیره اهل‌بیت (ع) و ارزش‌های اخلاقی و اسلامی.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🤝</div>
+      <h3>همکاری فرهنگی</h3>
+      <p>تقویت همبستگی میان هیأت‌ها، گروه‌های مذهبی و مجموعه‌های خیریه در فعالیت‌های مدنی و انسان‌دوستانه.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" id="international">
+  <h2>ارتباطات فرهنگی بین‌المللی</h2>
+  <div class="card">
+    <div class="icon">🌍</div>
+    <h3>ارتباط با شیعیان خارج از کشور</h3>
+    <p>
+      ارتباط و تبادل تجربه با شیعیان و مراکز فرهنگی و مذهبی
+      در کشورهای مختلف، معرفی معارف اهل‌بیت (ع)، همکاری
+      در برنامه‌های فرهنگی و هماهنگی مراسم مذهبی.
+    </p>
+    <p>
+      هدف ما گسترش دوستی، همدلی و همکاری‌های فرهنگی و
+      خیریه در سطح بین‌المللی است.
+    </p>
+  </div>
+</section>
+
+<section class="section" id="charity">
+  <h2>خدمات اجتماعی و فقرزدایی</h2>
+  <div class="cards">
+
+    <div class="card">
+      <div class="icon">❤️</div>
+      <h3>حمایت از نیازمندان</h3>
+      <p>کمک مالی و خدماتی به خانواده‌های کم‌برخوردار.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🍲</div>
+      <h3>اطعام و نذورات</h3>
+      <p>تهیه و توزیع غذای گرم و نذورات میان نیازمندان.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🧺</div>
+      <h3>بسته‌های معیشتی</h3>
+      <p>تهیه و توزیع مواد غذایی و اقلام ضروری زندگی.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🛠️</div>
+      <h3>کارهای داوطلبانه</h3>
+      <p>اجرای فعالیت‌های خدماتی، عمرانی و عام‌المنفعه برای کمک به مردم.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section" id="donation">
+  <div class="donation">
+    <h2>مشارکت در کارهای خیر</h2>
+    <p>
+      همراهی شما می‌تواند در اطعام، تهیه بسته‌های معیشتی
+      و حمایت از خانواده‌های نیازمند مؤثر باشد.
+    </p>
+
+    <div class="bank-info">
+      <h3>اطلاعات واریز کمک‌های مردمی</h3>
+      <p><strong>بانک:</strong> سپه</p>
+      <p><strong>نام صاحب حساب:</strong> علی میکانیکی</p>
+
+      <p><strong>شماره کارت:</strong></p>
+      <div class="bank-number" id="card">5892101792839934</div>
+      <br>
+      <button class="copy-btn" onclick="copyText('card')">
+        کپی شماره کارت
+      </button>
+
+      <p><strong>شماره شبا:</strong></p>
+      <div class="bank-number" id="sheba">IR750150000003001325486764</div>
+      <br>
+      <button class="copy-btn" onclick="copyText('sheba')">
+        کپی شماره شبا
+      </button>
+
+      <p style="font-size:13px;color:#666;margin-top:18px">
+        کمک‌های مردمی برای فعالیت‌های خیریه و خدمات
+        انسان‌دوستانه اعلام‌شده در این سایت مصرف می‌شود.
+        گزارش دریافت و هزینه‌کرد کمک‌ها باید شفاف و قابل پیگیری باشد.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <h2>ارتباط با مدیریت هیأت</h2>
+  <div class="contact">
+    <p><strong>مدیر هیأت:</strong> علی میکانیکی</p>
+    <p><strong>شماره تماس:</strong>
+      <a href="tel:+989118138769">۰۹۱۱۸۱۳۸۷۶۹</a>
+    </p>
+    <p><strong>ایمیل:</strong>
+      <a href="mailto:mikaniki.a@gmail.com">mikaniki.a@gmail.com</a>
+    </p>
+    <p><strong>موقعیت:</strong> بابل، استان مازندران</p>
+
+    <a class="eitaa"
+       href="https://eitaa.com/rahpouy"
+       target="_blank"
+       rel="noopener">
+      ✈ ورود به کانال رسمی هیأت در ایتا
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>هیأت رهپویان ولایت بابل</p>
+  <p>کتائب ام‌المصائب حضرت زینب کبری سلام‌الله‌علیها</p>
+  <p>مدیریت: علی میکانیکی</p>
+  <p>تمام حقوق این وب‌سایت محفوظ است.</p>
+</footer>
+
+<script>
+function copyText(id) {
+  const value = document.getElementById(id).innerText;
+
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(value)
+      .then(() => alert("شماره با موفقیت کپی شد."))
+      .catch(() => fallbackCopy(value));
+  } else {
+    fallbackCopy(value);
+  }
+}
+
+function fallbackCopy(value) {
+  const field = document.createElement("textarea");
+  field.value = value;
+  document.body.appendChild(field);
+  field.select();
+  document.execCommand("copy");
+  field.remove();
+  alert("شماره کپی شد.");
+}
+</script>
+
+</body>
+</html>
