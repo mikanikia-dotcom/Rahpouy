@@ -1,719 +1,700 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="وب‌سایت هیئت رهپویان ولایت بابل">
-  <title>هیئت رهپویان ولایت</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="وب‌سایت رسمی هیئت رهپویان ولایت بابل">
+<title>هیئت رهپویان ولایت</title>
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      font-family: Tahoma, Arial, sans-serif;
-      background: #f5f4ef;
-      color: #242424;
-      line-height: 2;
-    }
-
-    header {
-      background: linear-gradient(135deg, #073b2c, #126044);
-      color: white;
-      text-align: center;
-      padding: 45px 18px;
-      border-bottom: 5px solid #c9a449;
-    }
-
-    header h1 {
-      font-size: 30px;
-      margin: 0 0 8px;
-    }
-
-    header h2 {
-      color: #f0d68e;
-      font-size: 19px;
-      margin: 0 0 10px;
-    }
-
-    header p {
-      margin: 5px 0;
-    }
-
-    nav {
-      background: #082f25;
-      padding: 12px;
-      text-align: center;
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 5px 10px;
-      display: inline-block;
-      font-size: 14px;
-    }
-
-    nav a:hover {
-      color: #f0d68e;
-    }
-
-    .hero {
-      background: #e8eee8;
-      text-align: center;
-      padding: 45px 20px;
-    }
-
-    .hero h2 {
-      color: #075238;
-      font-size: 25px;
-    }
-
-    .container {
-      max-width: 1050px;
-      margin: auto;
-      padding: 20px;
-    }
-
-    section {
-      margin: 25px 0;
-      padding: 25px;
-      background: white;
-      border-radius: 12px;
-      box-shadow: 0 3px 12px #0000000c;
-    }
-
-    section h2 {
-      color: #075238;
-      border-right: 4px solid #c9a449;
-      padding-right: 12px;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 15px;
-    }
-
-    .card {
-      background: #f2f6f2;
-      border-radius: 10px;
-      padding: 18px;
-      border-bottom: 3px solid #c9a449;
-    }
-
-    .card h3 {
-      color: #075238;
-      margin-top: 0;
-    }
-
-    .manager {
-      background: #f8f3e5;
-      padding: 18px;
-      border-radius: 10px;
-      margin-top: 20px;
-    }
-
-    .donation {
-      background: #edf5ee;
-      border: 1px solid #c8ddca;
-    }
-
-    .button {
-      display: inline-block;
-      background: #075238;
-      color: white;
-      padding: 10px 20px;
-      text-decoration: none;
-      border-radius: 7px;
-      margin: 5px;
-      border: none;
-      cursor: pointer;
-      font-family: inherit;
-    }
-
-    .button:hover {
-      background: #0c7650;
-    }
-
-    .gold {
-      background: #b18b32;
-    }
-
-    .gold:hover {
-      background: #927027;
-    }
-
-    footer {
-      background: #082f25;
-      color: white;
-      text-align: center;
-      padding: 25px 15px;
-      margin-top: 35px;
-    }
-
-    footer a {
-      color: #f0d68e;
-    }
-
-    .admin-box {
-      background: #fff8e8;
-      border: 2px dashed #b18b32;
-    }
-
-    .admin-box input {
-      display: block;
-      width: 100%;
-      max-width: 400px;
-      padding: 12px;
-      margin: 10px 0;
-      border: 1px solid #bbb;
-      border-radius: 6px;
-      font-family: inherit;
-      direction: ltr;
-    }
-
-    #adminPanel {
-      display: none;
-    }
-
-    #adminMessage {
-      font-size: 14px;
-      color: #075238;
-      overflow-wrap: anywhere;
-    }
-
-    .editing [data-edit] {
-      outline: 2px dashed #c99a2e;
-      background: #fff9dc;
-      cursor: text;
-    }
-
-    .small-note {
-      color: #666;
-      font-size: 13px;
-    }
-
-    @media (max-width: 600px) {
-      header h1 {
-        font-size: 23px;
-      }
-
-      header h2 {
-        font-size: 16px;
-      }
-
-      section {
-        padding: 18px;
-      }
-
-      nav a {
-        margin: 4px 6px;
-      }
-    }
-  </style>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f5f4ef;color:#242424;line-height:2}
+header{background:linear-gradient(135deg,#073b2c,#126044);color:white;text-align:center;padding:45px 18px;border-bottom:5px solid #c9a449}
+header h1{font-size:30px;margin:0 0 8px}
+header h2{color:#f0d68e;font-size:19px;margin:0 0 10px}
+nav{background:#082f25;padding:12px;text-align:center;position:sticky;top:0;z-index:10}
+nav a{color:white;text-decoration:none;margin:5px 10px;display:inline-block;font-size:14px}
+nav a:hover{color:#f0d68e}
+.hero{background:#e8eee8;text-align:center;padding:40px 20px}
+.hero h2{color:#075238;font-size:25px}
+.container{max-width:1050px;margin:auto;padding:20px}
+section{margin:25px 0;padding:25px;background:white;border-radius:12px;box-shadow:0 3px 12px #0000000c}
+section h2{color:#075238;border-right:4px solid #c9a449;padding-right:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.card{background:#f2f6f2;border-radius:10px;padding:18px;border-bottom:3px solid #c9a449;min-width:0}
+.card h3{color:#075238;margin-top:0}
+.card img,.card video{width:100%;height:auto;max-height:350px;object-fit:contain;border-radius:8px}
+.manager{background:#f8f3e5;padding:18px;border-radius:10px;margin-top:20px}
+.donation{background:#edf5ee;border:1px solid #c8ddca}
+.button{display:inline-block;background:#075238;color:white;padding:10px 20px;text-decoration:none;border-radius:7px;margin:5px;border:none;cursor:pointer;font-family:inherit}
+.button:hover{background:#0c7650}
+.gold{background:#b18b32}
+.gold:hover{background:#927027}
+footer{background:#082f25;color:white;text-align:center;padding:25px 15px;margin-top:35px}
+footer a{color:#f0d68e}
+.admin-box{background:#fff8e8;border:2px dashed #b18b32}
+.admin-box input{display:block;width:100%;max-width:420px;padding:12px;margin:10px 0;border:1px solid #bbb;border-radius:6px;font-family:inherit;direction:ltr}
+#adminPanel{display:none}
+#adminMessage,#uploadMessage{font-size:14px;color:#075238;overflow-wrap:anywhere}
+.editing [data-edit]{outline:2px dashed #c99a2e;background:#fff9dc;cursor:text}
+.small-note{color:#666;font-size:13px}
+.counter{text-align:center;background:#edf5ee}
+.counter strong{font-size:25px;color:#075238}
+.media-title{overflow-wrap:anywhere}
+hr{border:0;border-top:1px solid #ddd;margin:25px 0}
+@media(max-width:600px){
+header h1{font-size:23px}
+header h2{font-size:16px}
+section{padding:18px}
+nav a{margin:4px 6px}
+}
+</style>
 </head>
 
 <body>
 
-  <header>
-    <h1 data-edit="site-title">هیئت رهپویان ولایت</h1>
-    <h2 data-edit="site-subtitle">کتائب ام المصائب حضرت زینب کبری سلام الله علیها</h2>
-    <p data-edit="site-location">بابل، استان مازندران</p>
-    <p data-edit="site-motto">فعالیت‌های فرهنگی، مذهبی، جهادی و خدمت‌رسانی</p>
-  </header>
-
-  <nav>
-    <a href="#about">درباره ما</a>
-    <a href="#activities">فعالیت‌ها</a>
-    <a href="#international">فعالیت بین‌المللی</a>
-    <a href="#charity">خدمات مردمی</a>
-    <a href="#donation">کمک مردمی</a>
-    <a href="#contact">ارتباط با ما</a>
-  </nav>
-
-  <div class="hero">
-    <h2 data-edit="hero-title">به پایگاه اطلاع‌رسانی هیئت رهپویان ولایت خوش آمدید</h2>
-    <p data-edit="hero-text">
-      گامی در مسیر ترویج فرهنگ اهل‌بیت علیهم‌السلام، وحدت، همدلی و خدمت به مردم
-    </p>
-  </div>
-
-  <main class="container">
-
-    <section id="about">
-      <h2 data-edit="about-title">درباره هیئت</h2>
-      <p data-edit="about-text">
-        هیئت رهپویان ولایت با هدف فعالیت‌های فرهنگی و مذهبی،
-        ترویج معارف اهل‌بیت علیهم‌السلام، گسترش همدلی و اتحاد،
-        خدمت‌رسانی به مردم و حمایت از نیازمندان فعالیت می‌کند.
-        این مجموعه تلاش دارد با استفاده از ظرفیت نیروهای مردمی،
-        برنامه‌های فرهنگی، مذهبی و اجتماعی را گسترش دهد.
-      </p>
-
-      <div class="manager">
-        <h3 data-edit="manager-title">مدیریت هیئت</h3>
-        <p data-edit="manager-text">
-          مدیریت و هماهنگی برنامه‌های هیئت با هدف خدمت به مردم،
-          ترویج فرهنگ اهل‌بیت و گسترش فعالیت‌های جهادی انجام می‌شود.
-        </p>
-      </div>
-    </section>
-
-    <section id="activities">
-      <h2 data-edit="activities-title">فعالیت‌های هیئت</h2>
-
-      <div class="cards">
-        <div class="card">
-          <h3 data-edit="activity1-title">فعالیت‌های فرهنگی و مذهبی</h3>
-          <p data-edit="activity1-text">
-            برگزاری مراسم‌ها، برنامه‌های مذهبی و ترویج معارف اسلامی و مکتب اهل‌بیت.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3 data-edit="activity2-title">اطعام و خدمت‌رسانی</h3>
-          <p data-edit="activity2-text">
-            مشارکت در برنامه‌های اطعام و کمک به خانواده‌های نیازمند.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3 data-edit="activity3-title">کار جهادی</h3>
-          <p data-edit="activity3-text">
-            انجام فعالیت‌های داوطلبانه و خدمت‌رسانی در مناطق و موقعیت‌های نیازمند کمک.
-          </p>
-        </div>
-
-        <div class="card">
-          <h3 data-edit="activity4-title">کمک به نیازمندان</h3>
-          <p data-edit="activity4-text">
-            حمایت مالی و خدماتی از افراد نیازمند و تلاش برای فقرزدایی.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section id="international">
-      <h2 data-edit="international-title">ارتباطات فرهنگی بین‌المللی</h2>
-      <h3 data-edit="international-subtitle">گسترش ارتباط و همدلی میان شیعیان</h3>
-      <p data-edit="international-text">
-        هیئت رهپویان ولایت در مسیر ارتباط فرهنگی با جوامع شیعی خارج از کشور،
-        هماهنگی برنامه‌های فرهنگی و مذهبی و تقویت همکاری میان مجموعه‌های
-        مذهبی و گروه‌های خدمت‌رسان فعالیت می‌کند.
-      </p>
-    </section>
-
-    <section id="charity">
-      <h2 data-edit="charity-title">خدمات مردمی و فعالیت‌های جهادی</h2>
-      <p data-edit="charity-text">
-        خدمت به مردم، کمک به خانواده‌های نیازمند، اطعام،
-        فعالیت‌های داوطلبانه و مشارکت در امور عام‌المنفعه
-        از اهداف این مجموعه است.
-      </p>
-    </section>
-
-    <section id="donation" class="donation">
-      <h2 data-edit="donation-title">مشارکت و کمک‌های مردمی</h2>
-      <p data-edit="donation-text">
-        خیرین و علاقه‌مندان می‌توانند برای پشتیبانی از برنامه‌های فرهنگی،
-        مذهبی و خدمات مردمی هیئت مشارکت کنند.
-      </p>
-
-      <p><strong>نام صاحب حساب:</strong>
-        <span data-edit="bank-owner">[نام صاحب حساب را وارد کنید]</span>
-      </p>
-
-      <p><strong>شماره کارت:</strong>
-        <span data-edit="bank-card">[شماره کارت را وارد کنید]</span>
-      </p>
-
-      <p><strong>شماره شبا:</strong>
-        <span data-edit="bank-iban">[شماره شبا را وارد کنید]</span>
-      </p>
-
-      <p class="small-note" data-edit="donation-note">
-        لطفاً پیش از واریز وجه، اطلاعات حساب را بررسی کنید.
-      </p>
-    </section>
-
-    <section id="contact">
-      <h2 data-edit="contact-title">ارتباط با هیئت</h2>
-
-      <p><strong>تلفن:</strong>
-        <span data-edit="contact-phone">[شماره تماس را وارد کنید]</span>
-      </p>
-
-      <p><strong>ایمیل:</strong>
-        <span data-edit="contact-email">[ایمیل را وارد کنید]</span>
-      </p>
-
-      <p><strong>کانال ایتا:</strong></p>
-      <a class="button" href="https://eitaa.com/rahpouy" target="_blank" rel="noopener">
-        ورود به کانال هیئت در ایتا
-      </a>
-    </section>
-
-    <section class="admin-box" id="admin">
-      <h2>ورود مدیر سایت</h2>
-
-      <div id="loginBox">
-        <p>
-          این بخش مخصوص مدیر سایت است. برای ورود از ایمیل و رمز عبوری
-          که در Firebase تعریف کرده‌ای استفاده کن.
-        </p>
-
-        <input
-          type="email"
-          id="adminEmail"
-          placeholder="ایمیل مدیر"
-          autocomplete="username"
-        >
-
-        <input
-          type="password"
-          id="adminPassword"
-          placeholder="رمز عبور پنل"
-          autocomplete="current-password"
-        >
-
-        <button class="button" id="loginButton" type="button">ورود به پنل</button>
-      </div>
-
-      <div id="adminPanel">
-        <h3>پنل مدیریت سایت</h3>
-
-        <p>
-          برای تغییر متن‌ها، دکمه فعال‌سازی ویرایش را بزن.
-          سپس روی متن موردنظر در سایت بزن و آن را تغییر بده.
-        </p>
-
-        <button class="button gold" id="editButton" type="button">
-          فعال‌سازی ویرایش متن‌ها
-        </button>
-
-        <button class="button" id="saveButton" type="button">
-          ذخیره تغییرات
-        </button>
-
-        <button class="button" id="cancelEditButton" type="button">
-          پایان ویرایش
-        </button>
-
-        <button class="button" id="logoutButton" type="button">
-          خروج از پنل
-        </button>
-      </div>
-
-      <p id="adminMessage" aria-live="polite"></p>
-
-      <p class="small-note">
-        توجه: برای ویرایش سایت باید اینترنت متصل باشد و تنظیمات Firebase کامل شده باشد.
-      </p>
-    </section>
-
-  </main>
-
-  <footer>
-    <p data-edit="footer-text">
-      هیئت رهپویان ولایت بابل؛ در مسیر فرهنگ اهل‌بیت و خدمت به مردم
-    </p>
-    <p>تمامی حقوق این وب‌سایت محفوظ است.</p>
-  </footer>
-
-  <!-- اتصال به Firebase -->
-  <script type="module">
-
-    import { initializeApp } from
-      "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-
-    import {
-      getAuth,
-      signInWithEmailAndPassword,
-      sendEmailVerification,
-      signOut,
-      onAuthStateChanged
-    } from
-      "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-
-    import {
-      getFirestore,
-      doc,
-      getDoc,
-      setDoc
-    } from
-      "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
-
-
-    // ======================================
-    // اطلاعات Firebase خودت را اینجا قرار بده
-    // ======================================
-
-    const firebaseConfig = {
-      apiKey: "YOUR_API_KEY",
-      authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-      projectId: "YOUR_PROJECT_ID",
-      storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
-      messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-      appId: "YOUR_APP_ID"
-    };
-
-    // ایمیل مجاز مدیر سایت
-    const ADMIN_EMAIL = "mikaniki.a@gmail.com";
-
-    // ======================================
-    // راه‌اندازی Firebase
-    // ======================================
-
-    const app = initializeApp(firebaseConfig);
-    const auth = getAuth(app);
-    const db = getFirestore(app);
-
-    const websiteRef = doc(db, "website", "content");
-
-    const loginBox = document.getElementById("loginBox");
-    const adminPanel = document.getElementById("adminPanel");
-    const adminMessage = document.getElementById("adminMessage");
-
-    const loginButton = document.getElementById("loginButton");
-    const editButton = document.getElementById("editButton");
-    const saveButton = document.getElementById("saveButton");
-    const cancelEditButton = document.getElementById("cancelEditButton");
-    const logoutButton = document.getElementById("logoutButton");
-
-    let editing = false;
-
-    function showMessage(message) {
-      adminMessage.textContent = message;
-    }
-
-    function editableElements() {
-      return document.querySelectorAll("[data-edit]");
-    }
-
-    function stopEditing() {
-      editing = false;
-      document.body.classList.remove("editing");
-
-      editableElements().forEach(element => {
-        element.contentEditable = "false";
-      });
-    }
-
-    function startEditing() {
-      editing = true;
-      document.body.classList.add("editing");
-
-      editableElements().forEach(element => {
-        element.contentEditable = "true";
-        element.spellcheck = true;
-      });
-
-      showMessage("ویرایش فعال شد. متن‌های موردنظر را تغییر بده.");
-    }
-
-    // ======================================
-    // بارگذاری متن‌های ذخیره‌شده
-    // ======================================
-
-    async function loadWebsiteContent() {
-      try {
-        const snapshot = await getDoc(websiteRef);
-
-        if (snapshot.exists()) {
-          const content = snapshot.data();
-
-          editableElements().forEach(element => {
-            const key = element.dataset.edit;
-
-            if (Object.prototype.hasOwnProperty.call(content, key)) {
-              element.textContent = content[key];
-            }
-          });
-        }
-      } catch (error) {
-        console.error("خطا در دریافت متن‌ها:", error);
-      }
-    }
-
-    await loadWebsiteContent();
-
-    // ======================================
-    // ورود مدیر
-    // ======================================
-
-    loginButton.addEventListener("click", async () => {
-      const email = document.getElementById("adminEmail").value
-        .trim().toLowerCase();
-
-      const password = document.getElementById("adminPassword").value;
-
-      if (!email || !password) {
-        showMessage("لطفاً ایمیل و رمز عبور را وارد کن.");
-        return;
-      }
-
-      if (email !== ADMIN_EMAIL.toLowerCase()) {
-        showMessage("این ایمیل اجازه ورود به پنل را ندارد.");
-        return;
-      }
-
-      loginButton.disabled = true;
-      showMessage("در حال بررسی اطلاعات ورود...");
-
-      try {
-        const result = await signInWithEmailAndPassword(
-          auth,
-          email,
-          password
-        );
-
-        if (!result.user.emailVerified) {
-          await sendEmailVerification(result.user);
-
-          await signOut(auth);
-
-          showMessage(
-            "ایمیل شما هنوز تأیید نشده است. لینک تأیید به ایمیلت ارسال شد. " +
-            "ابتدا ایمیل را تأیید کن و سپس دوباره وارد شو."
-          );
-
-          return;
-        }
-
-        showMessage("ورود موفقیت‌آمیز بود.");
-
-      } catch (error) {
-        console.error(error);
-
-        if (error.code === "auth/invalid-credential") {
-          showMessage("ایمیل یا رمز عبور اشتباه است.");
-        } else if (error.code === "auth/too-many-requests") {
-          showMessage("تعداد تلاش‌ها زیاد بوده است. کمی بعد دوباره امتحان کن.");
-        } else {
-          showMessage("ورود انجام نشد: " + error.message);
-        }
-      } finally {
-        loginButton.disabled = false;
-      }
-    });
-
-    // ======================================
-    // بررسی وضعیت ورود
-    // ======================================
-
-    onAuthStateChanged(auth, async user => {
-      stopEditing();
-
-      if (
-        user &&
-        user.email &&
-        user.email.toLowerCase() === ADMIN_EMAIL.toLowerCase() &&
-        user.emailVerified
-      ) {
-        loginBox.style.display = "none";
-        adminPanel.style.display = "block";
-
-        await loadWebsiteContent();
-
-        showMessage("شما به عنوان مدیر وارد شده‌اید.");
-      } else {
-        loginBox.style.display = "block";
-        adminPanel.style.display = "none";
-      }
-    });
-
-    // ======================================
-    // فعال‌سازی ویرایش
-    // ======================================
-
-    editButton.addEventListener("click", () => {
-      if (!auth.currentUser || !auth.currentUser.emailVerified) {
-        showMessage("ابتدا باید وارد پنل مدیریت شوی.");
-        return;
-      }
-
-      startEditing();
-    });
-
-    // ======================================
-    // ذخیره تغییرات در پایگاه داده
-    // ======================================
-
-    saveButton.addEventListener("click", async () => {
-      const user = auth.currentUser;
-
-      if (
-        !user ||
-        !user.emailVerified ||
-        user.email.toLowerCase() !== ADMIN_EMAIL.toLowerCase()
-      ) {
-        showMessage("اجازه ذخیره تغییرات را نداری.");
-        return;
-      }
-
-      const content = {};
-
-      editableElements().forEach(element => {
-        content[element.dataset.edit] = element.textContent;
-      });
-
-      saveButton.disabled = true;
-      showMessage("در حال ذخیره تغییرات...");
-
-      try {
-        await setDoc(websiteRef, content, { merge: true });
-
-        showMessage("تغییرات با موفقیت ذخیره شد.");
-
-        stopEditing();
-
-      } catch (error) {
-        console.error(error);
-        showMessage("ذخیره انجام نشد: " + error.message);
-      } finally {
-        saveButton.disabled = false;
-      }
-    });
-
-    // ======================================
-    // پایان ویرایش
-    // ======================================
-
-    cancelEditButton.addEventListener("click", async () => {
-      stopEditing();
-      await loadWebsiteContent();
-      showMessage("ویرایش پایان یافت و متن ذخیره‌شده بارگذاری شد.");
-    });
-
-    // ======================================
-    // خروج مدیر
-    // ======================================
-
-    logoutButton.addEventListener("click", async () => {
-      stopEditing();
-
-      try {
-        await signOut(auth);
-
-        loginBox.style.display = "block";
-        adminPanel.style.display = "none";
-
-        document.getElementById("adminPassword").value = "";
-
-        showMessage("از پنل مدیریت خارج شدی.");
-
-      } catch (error) {
-        showMessage("خروج انجام نشد: " + error.message);
-      }
-    });
-
-  </script>
+<header>
+<h1 data-edit="site-title">هیئت رهپویان ولایت</h1>
+<h2 data-edit="site-subtitle">کتائب ام المصائب حضرت زینب کبری سلام الله علیها</h2>
+<p data-edit="site-location">بابل، استان مازندران</p>
+<p data-edit="site-motto">فعالیت‌های فرهنگی، مذهبی، جهادی و خدمت‌رسانی</p>
+</header>
+
+<nav>
+<a href="#about">درباره ما</a>
+<a href="#activities">فعالیت‌ها</a>
+<a href="#international">فعالیت بین‌المللی</a>
+<a href="#charity">خدمات مردمی</a>
+<a href="#donation">کمک مردمی</a>
+<a href="#gallery">گالری</a>
+<a href="#contact">ارتباط با ما</a>
+</nav>
+
+<div class="hero">
+<h2 data-edit="hero-title">به پایگاه اطلاع‌رسانی هیئت رهپویان ولایت خوش آمدید</h2>
+<p data-edit="hero-text">گامی در مسیر ترویج فرهنگ اهل‌بیت علیهم‌السلام، وحدت، همدلی و خدمت به مردم</p>
+</div>
+
+<main class="container">
+
+<section id="about">
+<h2 data-edit="about-title">درباره هیئت</h2>
+<p data-edit="about-text">
+هیئت رهپویان ولایت با هدف فعالیت‌های فرهنگی و مذهبی،
+ترویج معارف اهل‌بیت علیهم‌السلام، گسترش همدلی و اتحاد،
+خدمت‌رسانی به مردم و حمایت از نیازمندان فعالیت می‌کند.
+این مجموعه تلاش دارد با استفاده از ظرفیت نیروهای مردمی،
+برنامه‌های فرهنگی، مذهبی و اجتماعی را گسترش دهد.
+</p>
+<div class="manager">
+<h3 data-edit="manager-title">مدیریت هیئت</h3>
+<p data-edit="manager-text">
+مدیریت و هماهنگی برنامه‌های هیئت با هدف خدمت به مردم،
+ترویج فرهنگ اهل‌بیت و گسترش فعالیت‌های جهادی انجام می‌شود.
+</p>
+</div>
+</section>
+
+<section id="activities">
+<h2 data-edit="activities-title">فعالیت‌های هیئت</h2>
+<div class="cards">
+<div class="card">
+<h3 data-edit="activity1-title">فعالیت‌های فرهنگی و مذهبی</h3>
+<p data-edit="activity1-text">برگزاری مراسم‌ها، برنامه‌های مذهبی و ترویج معارف اسلامی و مکتب اهل‌بیت.</p>
+</div>
+<div class="card">
+<h3 data-edit="activity2-title">اطعام و خدمت‌رسانی</h3>
+<p data-edit="activity2-text">مشارکت در برنامه‌های اطعام و کمک به خانواده‌های نیازمند.</p>
+</div>
+<div class="card">
+<h3 data-edit="activity3-title">کار جهادی</h3>
+<p data-edit="activity3-text">انجام فعالیت‌های داوطلبانه و خدمت‌رسانی در مناطق و موقعیت‌های نیازمند کمک.</p>
+</div>
+<div class="card">
+<h3 data-edit="activity4-title">کمک به نیازمندان</h3>
+<p data-edit="activity4-text">حمایت مالی و خدماتی از افراد نیازمند و تلاش برای فقرزدایی.</p>
+</div>
+</div>
+</section>
+
+<section id="international">
+<h2 data-edit="international-title">ارتباطات فرهنگی بین‌المللی</h2>
+<h3 data-edit="international-subtitle">گسترش ارتباط و همدلی میان شیعیان</h3>
+<p data-edit="international-text">
+هیئت رهپویان ولایت در مسیر ارتباط فرهنگی با جوامع شیعی خارج از کشور،
+هماهنگی برنامه‌های فرهنگی و مذهبی و تقویت همکاری میان مجموعه‌های
+مذهبی و گروه‌های خدمت‌رسان فعالیت می‌کند.
+</p>
+</section>
+
+<section id="charity">
+<h2 data-edit="charity-title">خدمات مردمی و فعالیت‌های جهادی</h2>
+<p data-edit="charity-text">
+خدمت به مردم، کمک به خانواده‌های نیازمند، اطعام،
+فعالیت‌های داوطلبانه و مشارکت در امور عام‌المنفعه
+از اهداف این مجموعه است.
+</p>
+</section>
+
+<section id="donation" class="donation">
+<h2 data-edit="donation-title">مشارکت و کمک‌های مردمی</h2>
+<p data-edit="donation-text">
+خیرین و علاقه‌مندان می‌توانند برای پشتیبانی از برنامه‌های فرهنگی،
+مذهبی و خدمات مردمی هیئت مشارکت کنند.
+</p>
+<p><strong>نام صاحب حساب:</strong> <span data-edit="bank-owner">[نام صاحب حساب]</span></p>
+<p><strong>شماره کارت:</strong> <span data-edit="bank-card">[شماره کارت]</span></p>
+<p><strong>شماره شبا:</strong> <span data-edit="bank-iban">[شماره شبا]</span></p>
+<p class="small-note" data-edit="donation-note">لطفاً پیش از واریز وجه، اطلاعات حساب را بررسی کنید.</p>
+</section>
+
+<section id="gallery">
+<h2>گالری تصاویر و فیلم‌های هیئت</h2>
+<p>تصاویر و فیلم‌های برنامه‌ها و فعالیت‌های هیئت رهپویان ولایت</p>
+<div id="galleryItems" class="cards">
+<p>در حال بارگذاری رسانه‌ها...</p>
+</div>
+</section>
+
+<section class="counter">
+<h2>آمار بازدید سایت</h2>
+<p>تعداد بازدیدهای ثبت‌شده:</p>
+<strong id="visitorCount">در حال بارگذاری...</strong>
+</section>
+
+<section id="contact">
+<h2 data-edit="contact-title">ارتباط با هیئت</h2>
+<p><strong>تلفن:</strong> <span data-edit="contact-phone">[شماره تماس]</span></p>
+<p><strong>ایمیل:</strong> <span data-edit="contact-email">[ایمیل]</span></p>
+<p><strong>کانال ایتا:</strong></p>
+<a class="button" href="https://eitaa.com/rahpouy" target="_blank" rel="noopener">ورود به کانال هیئت در ایتا</a>
+</section>
+
+<section class="admin-box" id="admin">
+<h2>ورود مدیر سایت</h2>
+
+<div id="loginBox">
+<p>ورود مخصوص مدیر سایت است. پس از ورود، در صورت نیاز ایمیل خود را تأیید کن.</p>
+<input type="email" id="adminEmail" placeholder="ایمیل مدیر" autocomplete="username">
+<input type="password" id="adminPassword" placeholder="رمز عبور پنل" autocomplete="current-password">
+<button class="button" id="loginButton" type="button">ورود به پنل</button>
+<button class="button gold" id="resendVerificationButton" type="button">ارسال مجدد لینک تأیید</button>
+</div>
+
+<div id="adminPanel">
+<h3>پنل مدیریت سایت</h3>
+
+<p>برای تغییر متن‌ها، ویرایش را فعال کن و روی متن موردنظر بزن.</p>
+
+<button class="button gold" id="editButton" type="button">فعال‌سازی ویرایش متن‌ها</button>
+<button class="button" id="saveButton" type="button">ذخیره تغییرات</button>
+<button class="button" id="cancelEditButton" type="button">لغو ویرایش</button>
+
+<hr>
+
+<h3>مدیریت تصاویر و فیلم‌ها</h3>
+<p>فایل عکس یا فیلم را انتخاب کن و برای آن عنوان بنویس.</p>
+
+<input type="file" id="mediaFile" accept="image/*,video/mp4,video/webm,video/quicktime">
+<input type="text" id="mediaTitle" placeholder="عنوان عکس یا فیلم">
+
+<p class="small-note">حداکثر حجم عکس: ۱۰ مگابایت. حداکثر حجم فیلم: ۱۰۰ مگابایت.</p>
+
+<button class="button gold" id="uploadMediaButton" type="button">بارگذاری و انتشار</button>
+<p id="uploadMessage" aria-live="polite"></p>
+
+<hr>
+<button class="button" id="logoutButton" type="button">خروج از پنل</button>
+</div>
+
+<p id="adminMessage" aria-live="polite"></p>
+<p class="small-note">برای کارکرد پنل، اتصال Firebase و تنظیم قوانین امنیتی الزامی است.</p>
+</section>
+
+</main>
+
+<footer>
+<p data-edit="footer-text">هیئت رهپویان ولایت بابل؛ در مسیر فرهنگ اهل‌بیت و خدمت به مردم</p>
+<p>تمامی حقوق این وب‌سایت محفوظ است.</p>
+</footer>
+
+<script type="module">
+
+import { initializeApp } from
+"https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+
+import {
+getAuth,
+signInWithEmailAndPassword,
+sendEmailVerification,
+signOut,
+onAuthStateChanged
+} from
+"https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+import {
+getFirestore,
+doc,
+getDoc,
+setDoc,
+collection,
+addDoc,
+getDocs,
+query,
+orderBy,
+runTransaction
+} from
+"https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+import {
+getStorage,
+ref,
+uploadBytes,
+getDownloadURL
+} from
+"https://www.gstatic.com/firebasejs/10.12.2/firebase-storage.js";
+
+// ==========================================
+// اطلاعات واقعی Firebase را از تنظیمات پروژه
+// دریافت کن و در این قسمت جایگزین کن.
+// ==========================================
+
+const firebaseConfig = {
+apiKey: "YOUR_API_KEY",
+authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+projectId: "YOUR_PROJECT_ID",
+storageBucket: "YOUR_STORAGE_BUCKET",
+messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+appId: "YOUR_APP_ID"
+};
+
+const ADMIN_EMAIL = "mikaniki.a@gmail.com";
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+const storage = getStorage(app);
+
+const websiteRef = doc(db, "website", "content");
+const counterRef = doc(db, "statistics", "visitors");
+const galleryRef = collection(db, "gallery");
+
+const loginBox = document.getElementById("loginBox");
+const adminPanel = document.getElementById("adminPanel");
+const adminMessage = document.getElementById("adminMessage");
+const uploadMessage = document.getElementById("uploadMessage");
+
+const loginButton = document.getElementById("loginButton");
+const resendButton = document.getElementById("resendVerificationButton");
+const editButton = document.getElementById("editButton");
+const saveButton = document.getElementById("saveButton");
+const cancelEditButton = document.getElementById("cancelEditButton");
+const logoutButton = document.getElementById("logoutButton");
+const uploadButton = document.getElementById("uploadMediaButton");
+
+let editing = false;
+
+function showMessage(message) {
+adminMessage.textContent = message;
+}
+
+function editableElements() {
+return document.querySelectorAll("[data-edit]");
+}
+
+function stopEditing() {
+editing = false;
+document.body.classList.remove("editing");
+
+editableElements().forEach(element => {
+element.contentEditable = "false";
+});
+}
+
+function startEditing() {
+editing = true;
+document.body.classList.add("editing");
+
+editableElements().forEach(element => {
+element.contentEditable = "true";
+element.spellcheck = true;
+});
+
+showMessage("ویرایش متن‌ها فعال شد.");
+}
+
+// ==========================================
+// بارگذاری و ذخیره متن‌های سایت
+// ==========================================
+
+async function loadWebsiteContent() {
+try {
+const snapshot = await getDoc(websiteRef);
+
+if (snapshot.exists()) {
+const content = snapshot.data();
+
+editableElements().forEach(element => {
+const key = element.dataset.edit;
+
+if (Object.prototype.hasOwnProperty.call(content, key)) {
+element.textContent = content[key];
+}
+});
+}
+} catch (error) {
+console.error(error);
+}
+}
+
+async function saveWebsiteContent() {
+const user = auth.currentUser;
+
+if (!user || !user.emailVerified ||
+user.email.toLowerCase() !== ADMIN_EMAIL.toLowerCase()) {
+showMessage("اجازه ذخیره تغییرات را نداری.");
+return;
+}
+
+const content = {};
+
+editableElements().forEach(element => {
+content[element.dataset.edit] = element.textContent;
+});
+
+saveButton.disabled = true;
+showMessage("در حال ذخیره تغییرات...");
+
+try {
+await setDoc(websiteRef, content, { merge: true });
+stopEditing();
+showMessage("تغییرات با موفقیت ذخیره شد.");
+} catch (error) {
+console.error(error);
+showMessage("ذخیره انجام نشد: " + error.message);
+} finally {
+saveButton.disabled = false;
+}
+}
+
+// ==========================================
+// ورود مدیر با Firebase Authentication
+// ==========================================
+
+loginButton.addEventListener("click", async () => {
+const email = document.getElementById("adminEmail").value.trim().toLowerCase();
+const password = document.getElementById("adminPassword").value;
+
+if (email !== ADMIN_EMAIL.toLowerCase()) {
+showMessage("این ایمیل اجازه ورود ندارد.");
+return;
+}
+
+if (!password) {
+showMessage("رمز عبور را وارد کن.");
+return;
+}
+
+loginButton.disabled = true;
+showMessage("در حال بررسی اطلاعات...");
+
+try {
+const result = await signInWithEmailAndPassword(auth, email, password);
+
+if (!result.user.emailVerified) {
+await sendEmailVerification(result.user);
+await signOut(auth);
+
+showMessage("لینک تأیید به ایمیل شما ارسال شد. ایمیل را باز کن و لینک را بزن؛ سپس دوباره وارد شو.");
+return;
+}
+
+showMessage("ورود موفقیت‌آمیز بود.");
+
+} catch (error) {
+console.error(error);
+
+if (error.code === "auth/invalid-credential") {
+showMessage("ایمیل یا رمز عبور اشتباه است.");
+} else if (error.code === "auth/too-many-requests") {
+showMessage("تلاش‌های ورود زیاد بوده است. بعداً دوباره امتحان کن.");
+} else {
+showMessage("خطا در ورود: " + error.message);
+}
+} finally {
+loginButton.disabled = false;
+}
+});
+
+// ارسال مجدد لینک تأیید
+resendButton.addEventListener("click", async () => {
+const email = document.getElementById("adminEmail").value.trim().toLowerCase();
+const password = document.getElementById("adminPassword").value;
+
+if (email !== ADMIN_EMAIL.toLowerCase() || !password) {
+showMessage("ایمیل مدیر و رمز عبور را وارد کن.");
+return;
+}
+
+try {
+const result = await signInWithEmailAndPassword(auth, email, password);
+
+if (result.user.emailVerified) {
+showMessage("ایمیل قبلاً تأیید شده است.");
+return;
+}
+
+await sendEmailVerification(result.user);
+await signOut(auth);
+
+showMessage("لینک تأیید دوباره به ایمیل ارسال شد.");
+} catch (error) {
+showMessage("ارسال لینک انجام نشد: " + error.message);
+}
+});
+
+// ==========================================
+// بررسی وضعیت ورود
+// ==========================================
+
+onAuthStateChanged(auth, async user => {
+stopEditing();
+
+if (
+user &&
+user.email &&
+user.email.toLowerCase() === ADMIN_EMAIL.toLowerCase() &&
+user.emailVerified
+) {
+loginBox.style.display = "none";
+adminPanel.style.display = "block";
+
+await loadWebsiteContent();
+showMessage("به پنل مدیریت خوش آمدی.");
+} else {
+loginBox.style.display = "block";
+adminPanel.style.display = "none";
+}
+});
+
+// ==========================================
+// دکمه‌های ویرایش و خروج
+// ==========================================
+
+editButton.addEventListener("click", () => {
+if (!auth.currentUser || !auth.currentUser.emailVerified) {
+showMessage("ابتدا وارد پنل مدیریت شو.");
+return;
+}
+startEditing();
+});
+
+saveButton.addEventListener("click", saveWebsiteContent);
+
+cancelEditButton.addEventListener("click", async () => {
+stopEditing();
+await loadWebsiteContent();
+showMessage("تغییرات ذخیره‌نشده لغو شد.");
+});
+
+logoutButton.addEventListener("click", async () => {
+stopEditing();
+
+try {
+await signOut(auth);
+document.getElementById("adminPassword").value = "";
+showMessage("از پنل خارج شدی.");
+} catch (error) {
+showMessage("خطا در خروج: " + error.message);
+}
+});
+
+// ==========================================
+// شمارنده بازدید
+// هر نشست مرورگر یک بار شمرده می‌شود.
+// ==========================================
+
+async function updateVisitorCounter() {
+const countElement = document.getElementById("visitorCount");
+
+try {
+if (!sessionStorage.getItem("rahpouy_visited")) {
+await runTransaction(db, async transaction => {
+const snapshot = await transaction.get(counterRef);
+
+if (!snapshot.exists()) {
+transaction.set(counterRef, { count: 1 });
+} else {
+const current = Number(snapshot.data().count || 0);
+transaction.update(counterRef, { count: current + 1 });
+}
+});
+
+sessionStorage.setItem("rahpouy_visited", "yes");
+}
+
+const snapshot = await getDoc(counterRef);
+const count = snapshot.exists() ? Number(snapshot.data().count || 0) : 0;
+
+countElement.textContent = count.toLocaleString("fa-IR");
+
+} catch (error) {
+console.error("Visitor counter:", error);
+countElement.textContent = "فعلاً در دسترس نیست";
+}
+}
+
+// ==========================================
+// نمایش گالری تصاویر و فیلم‌ها
+// ==========================================
+
+async function loadGallery() {
+const gallery = document.getElementById("galleryItems");
+gallery.replaceChildren();
+
+try {
+const galleryQuery = query(galleryRef, orderBy("createdAt", "desc"));
+const snapshot = await getDocs(galleryQuery);
+
+if (snapshot.empty) {
+gallery.textContent = "هنوز تصویری منتشر نشده است.";
+return;
+}
+
+snapshot.forEach(itemDoc => {
+const item = itemDoc.data();
+
+const card = document.createElement("div");
+card.className = "card";
+
+const title = document.createElement("h3");
+title.className = "media-title";
+title.textContent = item.title || "رسانه هیئت";
+card.appendChild(title);
+
+if (item.type === "video") {
+const video = document.createElement("video");
+video.src = item.url;
+video.controls = true;
+video.preload = "metadata";
+video.playsInline = true;
+card.appendChild(video);
+} else {
+const image = document.createElement("img");
+image.src = item.url;
+image.alt = item.title || "تصویر هیئت";
+image.loading = "lazy";
+card.appendChild(image);
+}
+
+gallery.appendChild(card);
+});
+
+} catch (error) {
+console.error(error);
+gallery.textContent = "بارگذاری گالری انجام نشد.";
+}
+}
+
+// ==========================================
+// بارگذاری عکس و فیلم در Firebase Storage
+// ==========================================
+
+uploadButton.addEventListener("click", async () => {
+const user = auth.currentUser;
+const file = document.getElementById("mediaFile").files[0];
+const title = document.getElementById("mediaTitle").value.trim();
+
+if (
+!user ||
+!user.emailVerified ||
+user.email.toLowerCase() !== ADMIN_EMAIL.toLowerCase()
+) {
+uploadMessage.textContent = "ابتدا با حساب مدیر وارد شو.";
+return;
+}
+
+if (!file) {
+uploadMessage.textContent = "ابتدا یک فایل انتخاب کن.";
+return;
+}
+
+const isImage = file.type.startsWith("image/");
+const isVideo = file.type.startsWith("video/");
+
+if (!isImage && !isVideo) {
+uploadMessage.textContent = "فقط عکس و فیلم مجاز است.";
+return;
+}
+
+const allowedVideoTypes = ["video/mp4", "video/webm", "video/quicktime"];
+const allowedImageTypes = ["image/jpeg", "image/png", "image/webp", "image/gif"];
+
+if (isImage && !allowedImageTypes.includes(file.type)) {
+uploadMessage.textContent = "فرمت عکس پشتیبانی نمی‌شود.";
+return;
+}
+
+if (isVideo && !allowedVideoTypes.includes(file.type)) {
+uploadMessage.textContent = "فرمت فیلم پشتیبانی نمی‌شود.";
+return;
+}
+
+const maxSize = isImage ? 10 * 1024 * 1024 : 100 * 1024 * 1024;
+
+if (file.size > maxSize) {
+uploadMessage.textContent = isImage
+? "حجم عکس باید کمتر از ۱۰ مگابایت باشد."
+: "حجم فیلم باید کمتر از ۱۰۰ مگابایت باشد.";
+return;
+}
+
+uploadButton.disabled = true;
+uploadMessage.textContent = "در حال بارگذاری فایل...";
+
+try {
+const safeName = file.name.replace(/[^a-zA-Z0-9._-]/g, "_");
+const path = "gallery/" + Date.now() + "_" + safeName;
+const fileRef = ref(storage, path);
+
+await uploadBytes(fileRef, file, {
+contentType: file.type
+});
+
+const url = await getDownloadURL(fileRef);
+
+await addDoc(galleryRef, {
+title: title || file.name,
+url: url,
+path: path,
+type: isVideo ? "video" : "image",
+createdAt: Date.now()
+});
+
+uploadMessage.textContent = "فایل با موفقیت منتشر شد.";
+document.getElementById("mediaFile").value = "";
+document.getElementById("mediaTitle").value = "";
+
+await loadGallery();
+
+} catch (error) {
+console.error(error);
+uploadMessage.textContent = "خطا در بارگذاری: " + error.message;
+} finally {
+uploadButton.disabled = false;
+}
+});
+
+// ==========================================
+// اجرای اولیه
+// ==========================================
+
+await loadWebsiteContent();
+await updateVisitorCounter();
+await loadGallery();
+
+</script>
 
 </body>
 </html>
