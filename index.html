@@ -692,7 +692,30 @@ uploadButton.disabled = false;
 // اجرای اولیه
 // ==========================================
 
-await loadWebsiteContent();
+await 
+async function loadWebsiteContent() {
+  try {
+    const response = await fetch("./data/site-content.json");
+
+    if (!response.ok) {
+      throw new Error("خطا در دریافت اطلاعات سایت");
+    }
+
+    const content = await response.json();
+
+    editableElements().forEach(element => {
+      const key = element.dataset.edit;
+
+      if (Object.prototype.hasOwnProperty.call(content, key)) {
+        element.textContent = content[key];
+      }
+    });
+
+  } catch (error) {
+    console.error("Content loading error:", error);
+  }
+}
+
 await updateVisitorCounter();
 await loadGallery();
 
