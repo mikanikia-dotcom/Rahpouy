@@ -78,6 +78,13 @@ nav a{margin:4px 6px}
 
 <main class="container">
 
+<section id="news">
+  <h2>اخبار و اطلاعیه‌های هیئت</h2>
+  <div id="newsItems" class="cards">
+    <p>در حال بارگذاری اخبار...</p>
+  </div>
+</section>
+<a href="#news">اخبار و اطلاعیه‌ها</a>
 <section id="about">
 <h2 data-edit="about-title">درباره هیئت</h2>
 <p data-edit="about-text">
@@ -333,6 +340,53 @@ showMessage("ویرایش متن‌ها فعال شد.");
 async function loadWebsiteContent() {
 try {
 const snapshot = await getDoc(websiteRef);
+
+async function loadNews() {
+  const container = document.getElementById("newsItems");
+
+  try {
+    const response = await fetch("./data/news.json");
+
+    if (!response.ok) {
+      throw new Error("دریافت اخبار ناموفق بود");
+    }
+
+    const news = await response.json();
+    container.replaceChildren();
+
+    const publishedNews = news.filter(item => item.published === true);
+
+    if (publishedNews.length === 0) {
+      container.textContent = "هنوز خبری منتشر نشده است.";
+      return;
+    }
+
+    publishedNews.forEach(item => {
+      const card = document.createElement("article");
+      card.className = "card";
+
+      const category = document.createElement("small");
+      category.textContent = item.category || "خبر";
+
+      const title = document.createElement("h3");
+      title.textContent = item.title;
+
+      const date = document.createElement("p");
+      date.className = "small-note";
+      date.textContent = item.date || "";
+
+      const description = document.createElement("p");
+      description.textContent = item.description || "";
+
+      card.append(category, title, date, description);
+      container.appendChild(card);
+    });
+
+  } catch (error) {
+    console.error("News error:", error);
+    container.textContent = "بارگذاری اخبار انجام نشد.";
+  }
+}
 
 if (snapshot.exists()) {
 const content = snapshot.data();
@@ -718,7 +772,7 @@ async function loadWebsiteContent() {
 
 await updateVisitorCounter();
 await loadGallery();
-
+await loadNews();
 </script>
 
 </body>
